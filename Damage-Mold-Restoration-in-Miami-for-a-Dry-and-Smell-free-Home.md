@@ -1,6 +1,10 @@
 Mold has lately become a menace in many houses mainly because of the fact that it is hard to identify and before you identify it spreads very quickly to the whole area and makes damage which you regret forever. There are many types of mold that can make your home their rest place, but if you keep a check at it before it has spread to the majority of the area then there is a chance that you can eradicate from your house forever. **Damage mold restoration in Miami** aims at restoring the furniture and parts of the house which was affected by the mold, but it is not easy to do so. 
 
+![](http://www.dademoldinspectors.net/images/wall_mold.jpg)
+
 Only professionals can properly [remove the mold](http://www.dademoldinspectors.net/miami-mold-inspectors.html), and for that these professionals are trained intensely to understand the nature of mold and the easiest way to get rid of it. Moreover, since they have experience in the field, they efficiently handle the problem without any difficulty.
+
+http://www.dademoldinspectors.net/images/storm_damage_water_damage.jpg
 
 Mold inspection and removal in Miami Fl follows a simple procedure where the first step is to identify the areas affected by the mold and then [inspect the damage](http://www.dademoldinspectors.net/water-damage.html) that has already been done by it. Mold mainly makes its home in moist and wet areas which is why it is always advised to keep one’s homes dry and clean so that they cannot make it their home. Mold also gives away a moist and bad smell through which one can identify the area where it has made its home. But, the biggest threat is the way it spreads, it spreads through the air and can intensify in merely 48 hours which is why damage mold restoration in Miami considers it best to get rid of the mold in the first instance of identification. These experts visit your home and identify the area affected, but their work does not end there. They then go on to remove the mold and ensure that it does not happen again in future.
 
